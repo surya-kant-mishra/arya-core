@@ -1,138 +1,19 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[codz]
-*$py.class
+# ==========================================
+# ARYA CORE — Git Ignore Configuration
+# ==========================================
 
-# C extensions
-*.so
-
-# Distribution / packaging
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-
-# PyInstaller
-#   Usually these files are written by a python template
-*.manifest
-*.spec
-
-# Installer logs
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Unit test / coverage reports
-htmlcov/
-.tox/
-.nox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.py.cover
-*.lcov
-.hypothesis/
-.pytest_cache/
-cover/
-
-# Translations
-*.mo
-*.pot
-
-# Django stuff:
-*.log
-local_settings.py
-db.sqlite3
-db.sqlite3-journal
-
-# Flask stuff:
-instance/
-.webassets-cache
-
-# Scrapy stuff:
-.scrapy
-
-# Sphinx documentation
-docs/_build/
-
-# PyBuilder
-.pybuilder/
-target/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# IPython
-profile_default/
-ipython_config.py
-
-# pyenv
-#   For a library or package, you might want to run the library in a Python virtual environment.
-# .python-version
-
-# pipenv
-# Pipfile.lock
-
-# uv
-# uv.lock
-
-# poetry
-# poetry.toml
-
-# pdm
-.pdm-python
-.pdm-build/
-
-# pixi
-.pixi/*
-!.pixi/config.toml
-
-# PEP 582
-__pypackages__/
-
-# Celery stuff
-celerybeat-schedule*
-celerybeat.pid
-
-# Redis
-*.rdb
-*.aof
-*.pid
-
-# RabbitMQ
-mnesia/
-rabbitmq/
-rabbitmq-data/
-
-# ActiveMQ
-activemq-data/
-
-# SageMath parsed files
-*.sage.py
-
-# Environment variables and secrets
+# Environment Variables & Secrets
 .env
 .env.*
 !.env.example
-.envrc
 
-# Virtual environments
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python Virtual Environments
 .venv/
 venv/
 env/
@@ -140,51 +21,75 @@ ENV/
 env.bak/
 venv.bak/
 
-# Operating system files
+# Python Build & Distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+.hypothesis/
+
+# Logs
+*.log
+logs/
+
+# Local Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# AI & RAG Local Data
+data/
+vector_store/
+chroma_db/
+embeddings_cache/
+
+# Uploads & Generated Files
+uploads/
+generated/
+tmp/
+temp/
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python Type Checking & Linting
+.mypy_cache/
+.ruff_cache/
+.pyright/
+.dmypy.json
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Operating System Files
 .DS_Store
 Thumbs.db
+Desktop.ini
 
-# Spyder project settings
-.spyderproject
-.spyproject
+# Node.js — Future Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
 
-# Rope project settings
-.ropeproject
+# Docker Local Overrides
+docker-compose.override.yml
 
-# mkdocs/Zensical documentation
-/site
-
-# Python type checkers
-.mypy_cache/
-.dmypy.json
-dmypy.json
-.pyre/
-.pytype/
-
-# Cython debug symbols
-cython_debug/
-
-# PyCharm
-# .idea/
-
-# Abstra
-.abstra/
-
-# Visual Studio Code
-# .vscode/
-# Temporary file for partial code execution
-tempCodeRunnerFile.py
-
-# Ruff cache
-.ruff_cache/
-
-# PyPI configuration
-.pypirc
-
-# Marimo
-marimo/_static/
-marimo/_lsp/
-__marimo__/
-
-# Streamlit
-.streamlit/secrets.toml
+# ==========================================
+# Keep source code, documentation,
+# migrations, tests, and .env.example
+# tracked in Git.
+# ==========================================
